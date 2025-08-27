@@ -1,0 +1,11 @@
+storage/
+storage/app/
+storage/app/public/
+storage/framework/
+storage/framework/cache/
+storage/framework/cache/data/
+storage/framework/sessions/
+storage/framework/testing/
+storage/framework/views/
+storage/logs/
+bootstrap/cache/
